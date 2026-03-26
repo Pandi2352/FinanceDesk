@@ -1,0 +1,42 @@
+
+> client@0.0.0 build
+> tsc -b && vite build
+
+src/pages/calculator/CalculatorPage.tsx(4,31): error TS6133: 'ArrowRight' is declared but its value is never read.
+src/pages/intelligence/IntelligencePage.tsx(4,57): error TS6133: 'Users' is declared but its value is never read.
+src/pages/loans/LoanDetails.tsx(6,36): error TS6133: 'Calendar' is declared but its value is never read.
+src/pages/loans/LoanDetails.tsx(7,17): error TS6133: 'AlertTriangle' is declared but its value is never read.
+src/pages/loans/LoanDetails.tsx(7,42): error TS6133: 'MapPin' is declared but its value is never read.
+src/pages/loans/LoanDetails.tsx(7,50): error TS6133: 'Shield' is declared but its value is never read.
+src/pages/loans/LoanDetails.tsx(7,61): error TS6133: 'Phone' is declared but its value is never read.
+src/pages/loans/LoanForm.tsx(5,53): error TS6133: 'Clock' is declared but its value is never read.
+src/pages/loans/LoanRestructure.tsx(4,36): error TS6133: 'CalendarDays' is declared but its value is never read.
+src/pages/loans/LoanRestructure.tsx(4,50): error TS6133: 'IndianRupee' is declared but its value is never read.
+src/pages/loans/LoanSimulation.tsx(47,66): error TS2345: Argument of type '"MONTHLY_FLAT"' is not assignable to parameter of type 'InterestType | (() => InterestType)'.
+src/pages/loans/LoanSimulation.tsx(77,14): error TS2678: Type '"MONTHLY_FLAT"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(78,14): error TS2678: Type '"BULLET"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(90,14): error TS2678: Type '"DAILY"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(103,14): error TS2678: Type '"WEEKLY_COLLECTION"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(140,12): error TS2678: Type '"MONTHLY_FLAT"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(149,12): error TS2678: Type '"BULLET"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(158,12): error TS2678: Type '"WEEKLY_COLLECTION"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(168,12): error TS2678: Type '"DAILY"' is not comparable to type 'InterestType'.
+src/pages/loans/LoanSimulation.tsx(244,15): error TS2367: This comparison appears to be unintentional because the types 'InterestType' and '"MONTHLY_FLAT"' have no overlap.
+src/pages/loans/LoanSimulation.tsx(244,50): error TS2367: This comparison appears to be unintentional because the types 'InterestType' and '"BULLET"' have no overlap.
+src/pages/loans/LoanSimulation.tsx(259,14): error TS2367: This comparison appears to be unintentional because the types 'InterestType' and '"DAILY"' have no overlap.
+src/pages/loans/LoanSimulation.tsx(274,14): error TS2367: This comparison appears to be unintentional because the types 'InterestType' and '"WEEKLY_COLLECTION"' have no overlap.
+src/pages/loans/LoanTimeline.tsx(219,29): error TS6133: 'isLast' is declared but its value is never read.
+src/pages/payments/RecordPayment.tsx(4,14): error TS6133: 'ArrowRight' is declared but its value is never read.
+src/pages/payments/RecordPayment.tsx(5,35): error TS6133: 'AlertTriangle' is declared but its value is never read.
+src/pages/payments/RecordPayment.tsx(5,50): error TS6133: 'Clock' is declared but its value is never read.
+src/pages/payments/RecordPayment.tsx(6,3): error TS6133: 'Calendar' is declared but its value is never read.
+src/pages/recovery/BorrowerFollowup.tsx(51,9): error TS6133: 'borrowerId' is declared but its value is never read.
+src/pages/recovery/OverdueDashboard.tsx(4,38): error TS6133: 'Users' is declared but its value is never read.
+src/pages/recovery/OverdueDashboard.tsx(5,23): error TS6133: 'TrendingDown' is declared but its value is never read.
+src/pages/recovery/OverdueDashboard.tsx(5,50): error TS6133: 'Calendar' is declared but its value is never read.
+src/pages/recovery/OverdueDashboard.tsx(5,60): error TS6133: 'Eye' is declared but its value is never read.
+src/pages/users/UserDetail.tsx(3,78): error TS6133: 'MapPin' is declared but its value is never read.
+src/pages/users/UserDetail.tsx(3,86): error TS6133: 'Briefcase' is declared but its value is never read.
+src/pages/users/UsersList.tsx(3,36): error TS6133: 'Phone' is declared but its value is never read.
+src/pages/users/UsersList.tsx(3,43): error TS6133: 'Mail' is declared but its value is never read.
+src/pages/users/UsersList.tsx(3,62): error TS6133: 'Calendar' is declared but its value is never read.
